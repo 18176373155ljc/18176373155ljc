@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title desc">
+  <title id="title">采购员回填测试</title>
+  <desc id="desc">只看空值会填回小周，通过五项。记录手动操作能保留空白，六项全过。</desc>
+  <style>
+    .amber { fill:#fdf6ea; stroke:#ecdcc2 }
+    .mint { fill:#eaf7f4; stroke:#bfdfd9 }
+    text { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif; fill:#102e42 }
+    .rule { font-size:28px; fill:#50636b }
+    .result { font-size:39px; font-weight:700 }
+    .pass { color:#08766c }
+    .warn { color:#965215 }
+    .score { font-size:27px; font-weight:600; fill:currentColor }
+    @media (prefers-color-scheme:dark) {
+      .amber { fill:#282621; stroke:#564634 }
+      .mint { fill:#102c32; stroke:#295554 }
+      text { fill:#f6f4e9 }
+      .rule { fill:#bad0d2 }
+      .warn { color:#ffd17e }
+      .pass { color:#7ddac8 }
+    }
+  </style>
+  <g stroke-width="2">
+    <rect x="1" y="1" width="309" height="218" rx="20" class="amber"/>
+    <rect x="330" y="1" width="309" height="218" rx="20" class="mint"/>
+  </g>
+  <g transform="translate(27 0)" class="warn">
+    <text class="rule" y="50">只看空值</text>
+    <text class="result" y="112">又填回了小周</text>
+    <path d="M0 142h256" stroke="currentColor" opacity=".25" stroke-width="2"/>
+    <text y="191" class="score">通过 5 / 6 项</text>
+    <g transform="translate(235 180)" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round">
+      <circle r="16"/><path d="M-5-5 5 5M-5 5 5-5"/>
+    </g>
+  </g>
+  <g transform="translate(356 0)" class="pass">
+    <text class="rule" y="50">记录手动操作</text>
+    <text class="result" y="112">保留了空白</text>
+    <path d="M0 142h256" stroke="currentColor" opacity=".25" stroke-width="2"/>
+    <text y="191" class="score">通过 6 / 6 项</text>
+    <g transform="translate(235 180)" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="16"/><path d="m-7 0 5 5 9-10"/>
+    </g>
+  </g>
+</svg>
