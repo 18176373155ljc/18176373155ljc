@@ -28,6 +28,13 @@
       @keyframes hover { 0%,100% {transform:translateY(2px)} 50% {transform:translateY(-6px)} }
       @keyframes travel { to { stroke-dashoffset:-120 } }
       @keyframes pulse { 0%,100% {opacity:.45} 50% {opacity:1} }
+      @media (max-width: 640px) {
+        #type text:first-of-type { font-size: 29px; letter-spacing: 2.3px; }
+        #type path:last-of-type { stroke-width: 7px; }
+      }
+      @media (max-width: 400px) {
+        #type text:first-of-type { font-size: 34px; letter-spacing: 1.8px; }
+      }
     </style>
   </defs>
   <g clip-path="url(#frame)">
@@ -73,7 +80,7 @@
       <path d="M603 264q78-26 163-18M923 263l183-41" fill="none" stroke="#38757A" stroke-width="4"/>
     </g>
     <path id="route" d="M462 265C600 245 537 70 636 69S712 235 822 165" fill="none" stroke="#AAE4D5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 11" opacity=".78"/>
-    <g id="spark" fill="#FFD167"><circle cx="565.6" cy="155" r="4"/><circle cx="822" cy="165" r="4"/></g>
+    <g id="spark" fill="#FFD167"><circle cx="565.07" cy="155" r="4"/><circle cx="822" cy="165" r="4"/></g>
     <g transform="translate(684 125) scale(.312)">
       <g id="float">
         <g id="head" transform="rotate(-5.8)">
@@ -93,7 +100,7 @@
     <g id="type" font-family="Inter, 'Segoe UI', Arial, sans-serif">
       <path d="m60 64 13 10-13 10m22 0h17" stroke-width="5" fill="none" stroke="#72D6C6" stroke-linejoin="round" stroke-linecap="round"/>
       <text x="119" y="82" font-size="22" fill="#A2E4D6" letter-spacing="3" font-weight="600" font-family="Consolas, 'Courier New', monospace">WORKFLOWS + ERP</text>
-      <text x="53" y="173" fill="#FBF7EF" font-weight="700" letter-spacing="-3.4" font-size="70">Building with <tspan fill="#FFD167">AI</tspan></text>
+      <text x="53" y="173" fill="#FBF7EF" font-weight="700" letter-spacing="-3.4" font-size="70" textLength="474" lengthAdjust="spacingAndGlyphs">Building with <tspan fill="#FFD167">AI</tspan></text>
       <path d="M59 206h75" stroke="#64C6BB" stroke-width="5" stroke-linecap="round"/>
     </g>
   </g>
