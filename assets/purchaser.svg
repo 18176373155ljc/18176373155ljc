@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="128" viewBox="0 0 900 128" role="img" aria-labelledby="title desc">
+  <title id="title">同样的六个场景，两种自动填单规则</title>
+  <desc id="desc">只看空值会填回小周，通过五项。记录手动操作能保留空白，六项全过。</desc>
+  <style>
+    .amber { fill:#fdf6ea; stroke:#ecdcc2 }
+    .mint { fill:#eaf7f4; stroke:#bfdfd9 }
+    .copy { font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif; fill:#102e42 }
+    .tag { font-size:19px; fill:#50636b }
+    .outcome { font-size:29px; font-weight:700 }
+    .score { font:700 48px 'Segoe UI',Arial,sans-serif }
+    .outof { font-size:27px; font-weight:500 }
+    .warn { fill:#975617 }
+    .pass { fill:#076f68 }
+    .hit { fill:#2e988e }
+    .miss { fill:#e39241 }
+    @media (prefers-color-scheme:dark) {
+      .amber { fill:#282621; stroke:#564634 }
+      .mint { fill:#102c32; stroke:#295554 }
+      .copy { fill:#f6f4e9 }
+      .tag { fill:#bad0d2 }
+      .warn,.miss { fill:#ffd17e }
+      .pass,.hit { fill:#7ddac8 }
+    }
+    @media (max-width:580px) {
+      .tag { font-size:35px; font-weight:500 }
+      .outcome { font-size:40px }
+      .score { font-size:63px }
+      .outof { font-size:39px }
+    }
+  </style>
+  <g transform="translate(1 1)">
+    <rect width="440" height="126" rx="17" class="amber" stroke-width="1.5"/>
+    <g class="copy">
+      <text x="29" y="46" class="tag">只看空值</text>
+      <text x="27" y="98" class="outcome">又填回了小周</text>
+    </g>
+    <g class="score warn">
+      <text x="358" y="72" text-anchor="middle">5<tspan class="outof"> / 6</tspan></text>
+      <rect x="301" y="92" rx="4" width="15" height="10" class="hit"/><rect x="321" y="92" rx="4" width="15" height="10" class="hit"/><rect x="341" y="92" rx="4" width="15" height="10" class="hit"/><rect x="361" y="92" rx="4" width="15" height="10" class="miss"/><rect x="381" y="92" rx="4" width="15" height="10" class="hit"/><rect x="401" y="92" rx="4" width="15" height="10" class="hit"/>
+    </g>
+  </g>
+  <g transform="translate(459 1)">
+    <rect width="440" height="126" rx="17" class="mint" stroke-width="1.5"/>
+    <g class="copy">
+      <text x="29" y="46" class="tag">记录手动操作</text>
+      <text x="27" y="98" class="outcome">保留了空白</text>
+    </g>
+    <g class="score pass">
+      <text x="358" y="72" text-anchor="middle">6<tspan class="outof"> / 6</tspan></text>
+      <rect x="301" y="92" rx="4" width="15" height="10" class="hit"/><rect x="321" y="92" rx="4" width="15" height="10" class="hit"/><rect x="341" y="92" rx="4" width="15" height="10" class="hit"/><rect x="361" y="92" rx="4" width="15" height="10" class="hit"/><rect x="381" y="92" rx="4" width="15" height="10" class="hit"/><rect x="401" y="92" rx="4" width="15" height="10" class="hit"/>
+    </g>
+  </g>
+</svg>

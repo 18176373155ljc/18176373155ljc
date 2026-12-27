@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264" role="img" aria-labelledby="heading details">
-  <title id="heading">Building with AI</title>
+  <title id="heading">效率实验室 · 让人少填一次</title>
   <desc id="details">青绿的小机器人沿着航线飞往日落时分的工厂。</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".16">
@@ -28,12 +28,12 @@
       @keyframes hover { 0%,100% {transform:translateY(2px)} 50% {transform:translateY(-6px)} }
       @keyframes travel { to { stroke-dashoffset:-120 } }
       @keyframes pulse { 0%,100% {opacity:.45} 50% {opacity:1} }
-      @media (max-width: 640px) {
-        #type text:first-of-type { font-size: 29px; letter-spacing: 2.3px; }
-        #type path:last-of-type { stroke-width: 7px; }
+      @media (max-width: 620px) {
+        #label { font-size: 34px; letter-spacing: 2px; }
+        #accent { stroke-width: 7px; }
       }
       @media (max-width: 400px) {
-        #type text:first-of-type { font-size: 34px; letter-spacing: 1.8px; }
+        #label { font-size: 39px; letter-spacing: 1px; }
       }
     </style>
   </defs>
@@ -97,11 +97,11 @@
       </g>
       </g>
     </g>
-    <g id="type" font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <path d="m60 64 13 10-13 10m22 0h17" stroke-width="5" fill="none" stroke="#72D6C6" stroke-linejoin="round" stroke-linecap="round"/>
-      <text x="119" y="82" font-size="22" fill="#A2E4D6" letter-spacing="3" font-weight="600" font-family="Consolas, 'Courier New', monospace">WORKFLOWS + ERP</text>
-      <text x="53" y="173" fill="#FBF7EF" font-weight="700" letter-spacing="-3.4" font-size="70" textLength="474" lengthAdjust="spacingAndGlyphs">Building with <tspan fill="#FFD167">AI</tspan></text>
-      <path d="M59 206h75" stroke="#64C6BB" stroke-width="5" stroke-linecap="round"/>
+    <g id="type" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+      <path d="m60 55 13 10-13 10m22 0h17" stroke-width="5" fill="none" stroke="#72D6C6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text id="label" x="119" y="75" font-size="26" fill="#A2E4D6" letter-spacing="2" font-weight="600">效率实验室<tspan fill="#6CBFB7">　/　</tspan><tspan font-family="'Segoe UI',Arial,sans-serif" letter-spacing="1">AI × ERP</tspan></text>
+      <text x="53" y="176" fill="#FBF7EF" font-size="76" font-weight="800" textLength="463" lengthAdjust="spacingAndGlyphs">让人<tspan fill="#FFD167">少填</tspan>一次</text>
+      <path id="accent" d="M61 211h75" stroke="#64C6BB" stroke-width="5" stroke-linecap="round"/>
     </g>
   </g>
 </svg>

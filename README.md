@@ -1,15 +1,17 @@
-<img src="./assets/workshop.svg" width="100%" alt="Building with AI · 工作流与 ERP">
+<img src="./assets/workshop.svg" width="100%" alt="效率实验室 · AI × ERP · 让人少填一次">
 
-我写 ERP，也用 AI 改进自己的工作流。**系统已经知道的信息，能不能让人少填一次？**
+### <img src="./assets/octicons/workflow-24.svg" width="21" height="21" align="absmiddle" alt=""> 星云 ERP · 人比接口快怎么办？
 
-### <img src="./assets/octicons/workflow-24.svg" width="21" height="21" align="absmiddle" alt=""> 星云 ERP · 采购流程
+我让采购单自动填上采购员本人，再让 AI 找反例。两种写法跑了 6 个测试，只差一项。
 
-采购单优先列出当前供应商的商品，换供应商时清空旧选项。退货单沿用原收货单的商品、规格和赠品标记。
+**第 4 项**，小周先选小林，再点「清空」。这时系统才返回默认值「小周」。
 
-<img src="./assets/octicons/git-merge-24.svg" width="17" height="17" align="absmiddle" alt=""> [前端 PR](https://github.com/ycggggoo/xingyun-front/pull/1) · [后端 PR](https://github.com/ycggggoo/xingyun/pull/2)　 `Vue` `TypeScript` `Java`
+<img src="./assets/purchaser.svg" width="100%" alt="只看空值会填回小周，通过 5 项。记录手动操作后保留空白，6 项全过。">
 
-### <img src="./assets/octicons/terminal-24.svg" width="21" height="21" align="absmiddle" alt=""> 终端里的回合制游戏
+**手动清空，也是一次选择。** 我用 [`purchaserTouched`](https://github.com/ycggggoo/xingyun-front/blob/cb7104a9d10191ad3d7fbd55281406b514b4097f/src/views/sc/purchase/order/add.vue#L553-L564) 记住这次操作。
 
-选择防御，本回合防御力增加 8 点。我把伤害计算和胜利结算放进 `BattleService`，改规则不用改菜单。
+<img src="./assets/octicons/git-merge-24.svg" width="17" height="17" align="absmiddle" alt=""> **[复现实验](./lab/)**　已合并 [Vue #1](https://github.com/ycggggoo/xingyun-front/pull/1) · [Java #2](https://github.com/ycggggoo/xingyun/pull/2)
 
-<img src="./assets/octicons/repo-24.svg" width="17" height="17" align="absmiddle" alt=""> [游戏仓库](https://github.com/18176373155ljc/text-fighting-game) · [战斗逻辑](https://github.com/18176373155ljc/text-fighting-game/blob/60c3f838d26e0747697435d5c0cb1cf4306ec8e1/src/main/java/com/ljc/textgame/service/BattleService.java)　 `Java 21` `Maven`
+---
+
+<img src="./assets/octicons/terminal-24.svg" width="19" height="19" align="absmiddle" alt=""> [终端回合制游戏](https://github.com/18176373155ljc/text-fighting-game) · [防御力 +8](https://github.com/18176373155ljc/text-fighting-game/blob/60c3f838d26e0747697435d5c0cb1cf4306ec8e1/src/main/java/com/ljc/textgame/service/BattleService.java)　`Java 21`
