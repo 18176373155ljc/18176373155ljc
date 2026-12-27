@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264" role="img" aria-labelledby="heading details">
+  <title id="heading">Building with AI</title>
+  <desc id="details">青绿的小机器人沿着航线飞往日落时分的工厂。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".16">
+      <stop stop-color="#0B2132"/><stop offset=".39" stop-color="#102E42"/>
+      <stop offset=".74" stop-color="#20606C"/><stop offset="1" stop-color="#469A9B"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFE59C"/><stop offset="1" stop-color="#FFB455"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#94DFD2" stroke-width=".8" opacity=".14" fill="none"/>
+    </pattern>
+    <pattern id="windows" width="13" height="17" patternUnits="userSpaceOnUse">
+      <rect width="7" height="9" x="2" y="1" fill="#7DD2C8"/>
+    </pattern>
+    <pattern id="lamps" width="14" height="18" patternUnits="userSpaceOnUse">
+      <rect width="9" height="10" y="4" fill="#FFD377"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="264" rx="21"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        #float { animation: hover 5s ease-in-out infinite; }
+        #route { animation: travel 12s linear infinite; }
+        #spark { animation: pulse 4s ease-in-out infinite; }
+      }
+      @keyframes hover { 0%,100% {transform:translateY(2px)} 50% {transform:translateY(-6px)} }
+      @keyframes travel { to { stroke-dashoffset:-120 } }
+      @keyframes pulse { 0%,100% {opacity:.45} 50% {opacity:1} }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="264" fill="url(#sky)"/>
+    <rect width="1080" height="264" fill="url(#grid)"/>
+    <g fill="#98D8C8" opacity=".6">
+      <circle cx="522" cy="44" r="2.2"/><circle cx="577" cy="88" r="1.6"/>
+      <circle cx="804" cy="32" r="2"/><circle cx="717" cy="48" r="1.6"/>
+      <circle cx="1029" cy="27" r="2.1"/><circle cx="485" cy="196" r="1.9"/>
+      <circle cx="554" cy="161" r="2.2"/><circle cx="626" cy="20" r="1.8"/>
+    </g>
+    <circle cx="915" cy="128" r="126" fill="#F6DC8A" opacity=".09"/>
+    <circle cx="915" cy="128" r="104" fill="#F6DC8A" opacity=".13"/>
+    <circle cx="915" cy="128" r="80" fill="url(#sun)"/>
+    <path d="M748 117h142c-9-9-23-11-36-9-6-13-16-19-31-19-15 0-28 10-31 20-23-4-34 1-44 8Zm207-38h153V43c-28-12-56-7-74 15-16-3-36 2-41 12-13-3-28 1-38 9Z" fill="#F4EECF" opacity=".48"/>
+    <path fill="#4E978F" d="M496 244 670 157 733 189 838 131 893 170 1031 99 1113 141V273H470Z"/>
+    <path fill="#2C7277" d="M455 257 649 175 720 208 812 161 844 180 910 145 966 167 1066 110 1110 148V278H435Z"/>
+    <path fill="#205160" d="M414 265Q556 225 658 194L723 216 844 174 900 187 1080 144V269Z"/>
+    <g id="works">
+      <g fill="#194153">
+        <path d="M698 250V213H728V185H773V215H850V250Z"/>
+        <path d="M927 207V133H986V159H1020V214Z"/>
+        <path d="M764 194V161H791V193Z"/>
+        <rect x="935" y="118" width="7" height="21"/>
+        <rect x="965" y="102" width="6" height="34"/>
+      </g>
+      <path d="M942 142h39v45h-39zm-207 52h30v19h-30z" fill="url(#windows)"/>
+      <g fill="#0E293A">
+        <path d="M810 210l3-91h17l3 91zm36 2 4-114h18l4 114z"/>
+        <path d="M758 250v-46l57-26v26l57-26v26l57-26v26h49v50z"/>
+        <path d="M986 247V165h34v-19h65v106z"/>
+      </g>
+      <path d="M810 119h23m15-21h22" stroke="#102D3D" stroke-width="6"/>
+      <path d="M812 132h19m18-20h20" stroke="#FFCC70" stroke-width="4"/>
+      <path d="M770 215h42v18h-42zm56 0h42v18h-42zm56 0h42v18h-42z" fill="url(#lamps)"/>
+      <path d="M1001 175h66v49h-66Z" fill="url(#windows)"/>
+      <g stroke="#0D2A3C" stroke-width="3.5" fill="none">
+        <path d="M1016 171V54h13v111m-13-107 13 14-13 13 13 12-13 14 13 14-13 13 13 14"/>
+        <path d="M932 84h131v6H932zm8 0 82-36 34 36M955 90v21"/>
+      </g>
+      <path d="M948 110h14v10h-14zm99-21h13v10h-13z" fill="#0D2A3C"/>
+      <path d="M391 271C588 246 621 216 803 242Q917 261 1080 208v80H391Z" fill="#0A2032"/>
+      <path d="M603 264q78-26 163-18M923 263l183-41" fill="none" stroke="#38757A" stroke-width="4"/>
+    </g>
+    <path id="route" d="M462 265C600 245 537 70 636 69S712 235 822 165" fill="none" stroke="#AAE4D5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 11" opacity=".78"/>
+    <g id="spark" fill="#FFD167"><circle cx="565.6" cy="155" r="4"/><circle cx="822" cy="165" r="4"/></g>
+    <g transform="translate(684 125) scale(.312)">
+      <g id="float">
+        <g id="head" transform="rotate(-5.8)">
+        <path id="shell" fill="#3499A1" d="M-215 -9 C-215 -101 -172 -151 -118 -174 C-99 -230 -54 -267 -12 -243 Q-54 -239 -80 -198 C-32 -188 -13 -201 -5 -228 C2 -251 -10 -285 -33 -310 C36 -290 71 -222 30 -190 C143 -190 207 -122 207 -12 V20 C207 119 185 152 106 160 L-19 176 C-133 191 -215 126 -215 19Z"/>
+        <path id="shell-light" fill="#5CB6B5" d="M-214.413 -27.196 C-209.099 -107.677 -168.327 -152.565 -118 -174 C-99 -230 -54 -267 -12 -243 Q-54 -239 -80 -198 C-32 -188 -13 -201 -5 -228 C2 -251 -10 -285 -33 -310 C36 -290 71 -222 30 -190 C72.733 -190 108.459 -180.275 136.366 -162.231 Q-122.914 -120.5 -214.413 -27.196Z"/>
+        <path id="side-panel" fill="#0E2435" d="M-170 -16 Q-170 -38 -148 -38 H-129 Q-110 -38 -110 -17 V23 Q-110 44 -131 46 L-148 48 Q-170 50 -170 25Z"/>
+        <path id="screen" fill="#0E2435" d="M-58 -39 C-58 -94 -27 -116 26 -119 L108 -127 C164 -132 190 -85 190 -23 V12 Q190 76 130 92 L28 112 C-26 123 -58 92 -58 34Z"/>
+        <g id="gaze" transform="translate(-2 -3)">
+          <path id="near-eye" fill="#FFD167" d="M9 -55 Q9 -75 31 -72 L54 -68 Q74 -65 74 -44 V5 A32.5 32.5 0 0 1 9 5Z"/>
+          <path id="far-eye" fill="#FFD167" d="M115 -51 Q115 -67 131 -71 L144 -74 Q162 -78 162 -55 V-2 C162 42 115 43 115 -2Z"/>
+          <circle cx="55" cy="-49" r="11" fill="#FBF7EF"/>
+          <circle cx="147" cy="-54" r="8" fill="#FBF7EF"/>
+        </g>
+      </g>
+      </g>
+    </g>
+    <g id="type" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+      <path d="m60 64 13 10-13 10m22 0h17" stroke-width="5" fill="none" stroke="#72D6C6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="119" y="82" font-size="22" fill="#A2E4D6" letter-spacing="3" font-weight="600" font-family="Consolas, 'Courier New', monospace">WORKFLOWS + ERP</text>
+      <text x="53" y="173" fill="#FBF7EF" font-weight="700" letter-spacing="-3.4" font-size="70">Building with <tspan fill="#FFD167">AI</tspan></text>
+      <path d="M59 206h75" stroke="#64C6BB" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
